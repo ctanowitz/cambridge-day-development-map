@@ -22,7 +22,9 @@ Click a color in the key to show only that type; click more to add them.
 The year menu shows places with a story published that year. Dot sizes, the list
 and popups then count only that year's stories.
 
-One dot is one place, with all its articles. Claude reads the articles and picks
+One dot is one place, with all its articles. Only articles marked "primary" in
+the sheet's Subject column are used, so a place only mentioned in passing is not
+on the map. Claude reads the articles and picks
 the type. Where the newsroom filed a story under Commercial Development or
 Residential Development, that label is kept unless the place is academic or
 public. Each answer and its reason is in `place_types.json`. To correct one,
@@ -66,14 +68,21 @@ version of the restaurant map's snippet:
 
 ## Updating
 
-After editing the sheet, or adding articles with
-`../Development/cambridgeday_developments.py`:
+After adding articles with `../Development/cambridgeday_developments.py`, fill in
+their Subject and Value (this uses Anthropic API credit, about a cent an article):
+
+```bash
+"../Cambridge Day Restaurants/venv/bin/python3" ../Development/review_articles.py
+```
+
+Then, or after editing the sheet by hand:
 
 ```bash
 "../Cambridge Day Restaurants/venv/bin/python3" export_data.py
 ```
 
-Rows without a latitude and longitude are left off the map.
+Rows without a latitude and longitude, or not marked "primary", are left off the
+map.
 
 Then publish the update:
 

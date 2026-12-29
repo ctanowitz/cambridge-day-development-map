@@ -224,38 +224,6 @@
   "type": "general"
  },
  {
-  "name": "Corcoran Park redevelopment",
-  "address": "8-12 May St, Cambridge, MA",
-  "excerpt": "The Cambridge Housing Authority is acting as if Donald Trump were not in the White House – despite deep cuts proposed to federal funding for low-income housing, the authority is planning to build hundreds of new affordable homes in the next five years, including a mixed-income “social housing” project that is publicly owned and managed.",
-  "url": "https://www.cambridgeday.com/2025/12/16/largest-affordable-housing-developer-in-cambridge-has-big-plans/",
-  "title": "The largest affordable housing developer in Cambridge has big plans",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2025/12/251215fi-CHA.jpg",
-  "date": "2025-12-16",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.378443,
-  "lng": -71.154063,
-  "type": "residential"
- },
- {
-  "name": "Jefferson Park Federal",
-  "address": "1 Jackson Place, Cambridge, MA",
-  "excerpt": "The Cambridge Housing Authority is acting as if Donald Trump were not in the White House – despite deep cuts proposed to federal funding for low-income housing, the authority is planning to build hundreds of new affordable homes in the next five years, including a mixed-income “social housing” project that is publicly owned and managed.",
-  "url": "https://www.cambridgeday.com/2025/12/16/largest-affordable-housing-developer-in-cambridge-has-big-plans/",
-  "title": "The largest affordable housing developer in Cambridge has big plans",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2025/12/251215fi-CHA.jpg",
-  "date": "2025-12-16",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.392895,
-  "lng": -71.135574,
-  "type": "residential"
- },
- {
   "name": "Clarendon Hill",
   "address": "24b North St, Somerville, MA",
   "excerpt": "Residents and local union leaders spoke out Wednesday against what they describe as safety issues and worker mistreatment at the ongoing Clarendon Hill affordable housing project in Somerville.",
@@ -366,22 +334,6 @@
   "lat": 42.3823051,
   "lng": -71.1056076,
   "type": "commercial"
- },
- {
-  "name": "Lubavitch of Cambridge (Harvard Chabad) center expansion",
-  "address": "38-40 Banks St., Cambridge, MA",
-  "excerpt": "Cambridge is unexpectedly losing some of its authority to regulate development and other land uses by religious and educational groups, including Harvard University and the Massachusetts Institute of Technology.",
-  "url": "https://www.cambridgeday.com/2025/05/22/multifamily-housing-law-costs-cambridge-power-in-religious-and-educational-development-limits/",
-  "title": "Multifamily housing law costs Cambridge power in religious and educational development limits",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2025/05/250522fi-Chabad.png",
-  "date": "2025-05-22",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.369601,
-  "lng": -71.1143772,
-  "type": "general"
  },
  {
   "name": "Lubavitch of Cambridge (Harvard Chabad House) expansion",
@@ -718,38 +670,6 @@
   "lat": 42.3823051,
   "lng": -71.1056076,
   "type": "commercial"
- },
- {
-  "name": "7th Spoke (Asana Partners lab redevelopment, Davis Square Plaza)",
-  "address": "260 Elm St., Somerville, MA",
-  "excerpt": "As Somerville reimagines Davis Square – again – two sprawling projects affecting block-sized parcels are on hold.",
-  "url": "https://www.cambridgeday.com/2024/01/31/davis-square-braces-for-pair-of-redevelopments-shaking-up-a-plaza-elm-street-and-their-retailers-2/",
-  "title": "Two stalled lab developments stand over reimagining of Somerville's Davis Square",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2024/01/013124i-Clementi-Davis-Square-b.jpg",
-  "date": "2024-01-31",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.395661,
-  "lng": -71.122214,
-  "type": "commercial"
- },
- {
-  "name": "Scape lab development, Davis Square",
-  "address": "231-249 Elm Street, Somerville, MA",
-  "excerpt": "As Somerville reimagines Davis Square – again – two sprawling projects affecting block-sized parcels are on hold.",
-  "url": "https://www.cambridgeday.com/2024/01/31/davis-square-braces-for-pair-of-redevelopments-shaking-up-a-plaza-elm-street-and-their-retailers-2/",
-  "title": "Two stalled lab developments stand over reimagining of Somerville's Davis Square",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2024/01/013124i-Clementi-Davis-Square-b.jpg",
-  "date": "2024-01-31",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.3947203,
-  "lng": -71.1214472,
-  "type": "residential"
  },
  {
   "name": "Jerry's Pond",
@@ -1152,22 +1072,6 @@
   "type": "residential"
  },
  {
-  "name": "Jefferson Park Federal",
-  "address": "1 Jackson Place, Cambridge, MA",
-  "excerpt": "The first report on the effects of Affordable Housing Overlay zoning seemed to raise as many questions as it answered, but city councillors decided Monday at their sole meeting of the summer to keep wondering until they could hold a comprehensive Housing Committee hearing.",
-  "url": "https://www.cambridgeday.com/2022/08/02/checking-success-of-affordable-housing-overlay-councillors-wonder-at-walkaways-and-rejections/",
-  "title": "Checking success of Affordable Housing Overlay, councillors wonder at walkaways and rejections",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2022/08/080222fi-52-New-St.png",
-  "date": "2022-08-02",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.392895,
-  "lng": -71.135574,
-  "type": "residential"
- },
- {
   "name": "Rindge Commons",
   "address": "430 Rindge Avenue, Cambridge, MA",
   "excerpt": "The head of affordable housing developer Just a Start and his 18-year-old son will ride bicycles across the country in a fundraiser for Just a Start’s Rindge Commons project and two organizations targeting homelessness.",
@@ -1232,22 +1136,6 @@
   "type": "residential"
  },
  {
-  "name": "Boynton Gateway",
-  "address": "101 South St, Somerville, MA",
-  "excerpt": "The remaking of Harvard Square’s Garage mall has been revised coming out of a Historical Commission hearing held Jan. 6 to include lab and life-sciences space.",
-  "url": "https://www.cambridgeday.com/2022/01/31/labs-are-now-in-an-updated-garage-mall-remake-harvard-divinity-school-shows-off-its-swartz-hall/",
-  "title": "Labs are now in an updated Garage mall remake; Harvard Divinity School shows off its Swartz Hall",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2022/01/013122fi-The-Garage.png",
-  "date": "2022-01-31",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.3751786,
-  "lng": -71.0915597,
-  "type": "commercial"
- },
- {
   "name": "Swartz Hall, Harvard Divinity School",
   "address": "45 Francis Ave, Cambridge, MA",
   "excerpt": "The remaking of Harvard Square’s Garage mall has been revised coming out of a Historical Commission hearing held Jan. 6 to include lab and life-sciences space.",
@@ -1271,22 +1159,6 @@
   "title": "Mayors' letter about Walden Square problems puts Winn development on notice with funder (corrected)",
   "image": "https://www.cambridgeday.com/wp-content/uploads/2022/01/012722fi-Walden-Square-rally.jpg",
   "date": "2022-01-27",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.3890248,
-  "lng": -71.1324501,
-  "type": "residential"
- },
- {
-  "name": "Walden Square affordable housing project",
-  "address": "102 Sherman Street, Cambridge, MA",
-  "excerpt": "Planning officials voiced serious misgivings last week around the specifics of the Affordable Housing Overlay, which so far underlies three projects making their way through Cambridge’s permitting process.",
-  "url": "https://www.cambridgeday.com/2021/12/27/even-as-yard-and-parking-changes-head-to-defeat-planning-board-notes-aho-features-that-concern/",
-  "title": "Even as yard and parking changes head to defeat, Planning Board notes AHO features that concern",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2021/12/122721fi-Walden-Square.jpg",
-  "date": "2021-12-27",
   "categories": [
    "Development"
   ],
@@ -1489,22 +1361,6 @@
   "type": "academic"
  },
  {
-  "name": "University Park",
-  "address": "300 Massachusetts Avenue, Cambridge, MA",
-  "excerpt": "A $3.5 billion sale of Brookfield Asset Management was announced Monday, with about 90 percent of the office space it owns in Cambridge – part of the company’s purchase of Forest City two years ago.",
-  "url": "https://www.cambridgeday.com/2020/12/14/brookfield-sale-at-3-5b-could-look-like-68m-added-to-affordable-housing-with-transfer-fee/",
-  "title": "Brookfield sale at $3.5B could look like $68M added to affordable housing with transfer fee",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2020/12/121420fi-University-Park.jpg",
-  "date": "2020-12-14",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.3622821,
-  "lng": -71.0988009,
-  "type": "commercial"
- },
- {
   "name": "Millers River",
   "address": "15 Lambert St #101, Cambridge, MA",
   "excerpt": "The city’s construction moratorium early in the pandemic, together with new safety requirements for workers, will cost the Cambridge Housing Authority at least $1.4 million in extra expenses for renovations at three sites, according to contract changes approved since August.",
@@ -1534,38 +1390,6 @@
   "approximate": true,
   "lat": 42.4003825,
   "lng": -71.1320401,
-  "type": "residential"
- },
- {
-  "name": "Jefferson Park Federal",
-  "address": "1 Jackson Place, Cambridge, MA",
-  "excerpt": "The Cambridge Housing Authority says it faces a delay as long as 15 years in some of its remaining public housing modernization projects as well as in plans to build new affordable housing, unless Congress approves a proposal to remove limits on a key element in its financing strategy.",
-  "url": "https://www.cambridgeday.com/2020/11/01/affordable-housing-upgrades-and-construction-could-take-15-years-to-finish-without-clarks-bill/",
-  "title": "Affordable housing upgrades and construction could take 15 years to finish without Clark's bill",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2020/12/103120fi-CHA-Clark.jpg",
-  "date": "2020-11-01",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.392895,
-  "lng": -71.135574,
-  "type": "residential"
- },
- {
-  "name": "Corcoran Park",
-  "address": "8-12 May St, Cambridge, MA",
-  "excerpt": "The Cambridge Housing Authority says it faces a delay as long as 15 years in some of its remaining public housing modernization projects as well as in plans to build new affordable housing, unless Congress approves a proposal to remove limits on a key element in its financing strategy.",
-  "url": "https://www.cambridgeday.com/2020/11/01/affordable-housing-upgrades-and-construction-could-take-15-years-to-finish-without-clarks-bill/",
-  "title": "Affordable housing upgrades and construction could take 15 years to finish without Clark's bill",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2020/12/103120fi-CHA-Clark.jpg",
-  "date": "2020-11-01",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.378443,
-  "lng": -71.154063,
   "type": "residential"
  },
  {
@@ -1614,22 +1438,6 @@
   "approximate": true,
   "lat": 42.3636722,
   "lng": -71.1015016,
-  "type": "commercial"
- },
- {
-  "name": "Cantab Lounge parcel",
-  "address": "738 Massachusetts Ave, Cambridge, MA",
-  "excerpt": "Two citizen-led attempts to protect Central Square against changes threatened by a wave of development have been begun and scrubbed since it was learned that The Middle East property is on the block.",
-  "url": "https://www.cambridgeday.com/2020/02/12/citizens-frustrated-in-two-attempted-solutions-for-development-looming-over-central-square/",
-  "title": "Citizens frustrated in two attempted solutions for development looming over Central Square",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2020/02/021220fi-Middle-East-b.jpg",
-  "date": "2020-02-12",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.3661423,
-  "lng": -71.1052844,
   "type": "commercial"
  },
  {
@@ -2066,54 +1874,6 @@
   "type": "residential"
  },
  {
-  "name": "596 Massachusetts Avenue",
-  "address": "596 Massachusetts Ave., Cambridge, MA",
-  "excerpt": "An effort to reduce vacant storefronts in Cambridge is showing some success, dropping 12 percent between November 2024 and October 2025, according to Pardis Saffari, the city’s director of economic opportunity and development.",
-  "url": "https://www.cambridgeday.com/2026/04/05/long-term-vacancies-cambridge/",
-  "title": "“I want to lease that space more than anybody else in the world”",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2026/04/596-Mass-Ave-scaled.jpg",
-  "date": "2026-04-05",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3646698,
-  "lng": -71.1033809,
-  "type": "commercial"
- },
- {
-  "name": "Harvard Square Theatre",
-  "address": "10 Church St., Cambridge, MA",
-  "excerpt": "An effort to reduce vacant storefronts in Cambridge is showing some success, dropping 12 percent between November 2024 and October 2025, according to Pardis Saffari, the city’s director of economic opportunity and development.",
-  "url": "https://www.cambridgeday.com/2026/04/05/long-term-vacancies-cambridge/",
-  "title": "“I want to lease that space more than anybody else in the world”",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2026/04/596-Mass-Ave-scaled.jpg",
-  "date": "2026-04-05",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3741833,
-  "lng": -71.1196504,
-  "type": "commercial"
- },
- {
-  "name": "Former Rod Dee Thai",
-  "address": "1906 Massachusetts Ave., Cambridge, MA",
-  "excerpt": "An effort to reduce vacant storefronts in Cambridge is showing some success, dropping 12 percent between November 2024 and October 2025, according to Pardis Saffari, the city’s director of economic opportunity and development.",
-  "url": "https://www.cambridgeday.com/2026/04/05/long-term-vacancies-cambridge/",
-  "title": "“I want to lease that space more than anybody else in the world”",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2026/04/596-Mass-Ave-scaled.jpg",
-  "date": "2026-04-05",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3888586,
-  "lng": -71.1200106,
-  "type": "commercial"
- },
- {
   "name": "Porter St. vacant parcel (Cambridge Housing Authority)",
   "address": "16-28 Porter St., Cambridge, MA",
   "excerpt": "The Cambridge Housing Authority is buying a large parcel of vacant land on Porter St. in the Wellington-Harrington neighborhood and could build approximately 50 units of low-income housing there, officials of the public housing agency said Wednesday.",
@@ -2178,22 +1938,6 @@
   "type": "residential"
  },
  {
-  "name": "Columbia Street condo redevelopment",
-  "address": "363-365 Columbia St., Cambridge, MA",
-  "excerpt": "Cambridge developer Patrick Barrett’s potentially landmark suit against the city’s inclusionary zoning policy was scheduled to have a timeline set today but the court was closed because of conditions after the massive nor’easter that pummeled the Boston area.",
-  "url": "https://www.cambridgeday.com/2026/02/24/ag-defends-zoning-laws/",
-  "title": "Cambridge’s inclusionary zoning laws will be defended by Attorney General",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2026/02/365-Columbia-St-scaled.png",
-  "date": "2026-02-24",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3719358,
-  "lng": -71.0952734,
-  "type": "residential"
- },
- {
   "name": "31-37 Mellen St. (former Lesley University properties)",
   "address": "31-37 Mellen St., Cambridge, MA",
   "excerpt": "After buying three parcels that will let it create up to 110 low-income housing units, the Cambridge Housing Authority is seeking to purchase more properties, it was disclosed on Thursday.",
@@ -2239,22 +1983,6 @@
   "approximate": false,
   "lat": 42.3846204,
   "lng": -71.119762,
-  "type": "residential"
- },
- {
-  "name": "Columbia St. condominium redevelopment",
-  "address": "345-365 Columbia St., Cambridge, MA",
-  "excerpt": "Inclusionary zoning, Cambridge’s method of ensuring there are affordable units in housing developments, is unconstitutional, claims a lawsuit filed Tuesday in the Massachusetts Land Court.",
-  "url": "https://www.cambridgeday.com/2025/12/05/suit-claims-inclusionary-zoning-is-illegal/",
-  "title": "Suit claims inclusionary zoning is illegal",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2019/10/102019i-Market-Central-construction.jpg",
-  "date": "2025-12-05",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3715628,
-  "lng": -71.0954526,
   "type": "residential"
  },
  {
@@ -3842,22 +3570,6 @@
   "type": "residential"
  },
  {
-  "name": "200 McGrath Highway lab development",
-  "address": "200 McGrath Highway, Somerville, MA",
-  "excerpt": "Faced with growing gentrification in Somerville and an impending MBTA green line extension, more than 100 local activist organizations formed Union United in 2014 to fight for “development without displacement.”",
-  "url": "https://www.cambridgeday.com/2023/06/07/somerville-residents-demand-transparency-of-city-about-negotiations-on-a-rapidly-changing-skyline/",
-  "title": "Somerville residents demand transparency of city about negotiations on a rapidly changing skyline",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2025/05/250515i-Union-Square.jpg",
-  "date": "2023-06-07",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3763415,
-  "lng": -71.0913518,
-  "type": "commercial"
- },
- {
   "name": "Mystic Valley Foundry building",
   "address": "14-16 Horace St., Somerville, MA",
   "excerpt": "The nonprofit developer Just A Start and its contractors celebrated the topping off of its Economic Mobility Hub at Rindge Commons on May 18.",
@@ -4223,22 +3935,6 @@
   "approximate": false,
   "lat": 42.3821971,
   "lng": -71.0981364,
-  "type": "residential"
- },
- {
-  "name": "52 New St.",
-  "address": "52 New St., Cambridge, MA",
-  "excerpt": "The first report on the effects of Affordable Housing Overlay zoning seemed to raise as many questions as it answered, but city councillors decided Monday at their sole meeting of the summer to keep wondering until they could hold a comprehensive Housing Committee hearing.",
-  "url": "https://www.cambridgeday.com/2022/08/02/checking-success-of-affordable-housing-overlay-councillors-wonder-at-walkaways-and-rejections/",
-  "title": "Checking success of Affordable Housing Overlay, councillors wonder at walkaways and rejections",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2022/08/080222fi-52-New-St.png",
-  "date": "2022-08-02",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3878774,
-  "lng": -71.1396172,
   "type": "residential"
  },
  {

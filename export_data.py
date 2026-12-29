@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 Writes data/developments.json for the map page from the "Cambridge Day
-Developments" Google Sheet. Only reads the sheet, never changes it.
+Developments" Google Sheet. Only reads the sheet, never changes it. Only rows
+whose Subject is "primary" are used.
 
 Each place is sorted into commercial, residential, academic, public or general by
 having Claude read its articles (from the
@@ -140,16 +141,21 @@ def main() -> int:
         sys.exit("The sheet is empty. Nothing written.")
     header = rows[0]
     needed = ("Headline", "Address", "First Sentence", "Article", "Date", "Category", "Image", "Latitude",
-              "Longitude", "Location Check", "Development", "Needs Checking")
+              "Longitude", "Location Check", "Development", "Needs Checking", "Subject")
     missing = [h for h in needed if h not in header]
     if missing:
         sys.exit(f"The sheet no longer has these columns: {', '.join(missing)}. Nothing written.")
 
-    records, no_coords, bad = [], 0, []
+    records, no_coords, not_primary, unread, bad = [], 0, 0, [], []
     for n, row in enumerate(rows[1:], 2):
         r = dict(zip(header, row + [""] * (len(header) - len(row))))
         if not r["Latitude"].strip() or not r["Longitude"].strip():
             no_coords += 1
+            continue
+        if r["Subject"].strip().lower() != "primary":
+            not_primary += 1
+            if not r["Subject"].strip():
+                unread.append(n)
             continue
         try:
             lat, lng = float(r["Latitude"]), float(r["Longitude"])
@@ -172,7 +178,9 @@ def main() -> int:
         })
     failed = sort_places(records)
     OUT.write_text(json.dumps(records, indent=1, ensure_ascii=False), encoding="utf-8")
-    print(f"Wrote {len(records)} rows to {OUT.name} ({no_coords} skipped, no coordinates)")
+    print(f"Wrote {len(records)} rows to {OUT.name} ({no_coords} skipped, no coordinates; {not_primary} skipped, not primary)")
+    if unread:
+        print(f"Rows with no Subject yet (run ../Development/review_articles.py): {unread}")
     if bad:
         print(f"Skipped sheet rows with unreadable coordinates: {bad}")
     if failed:
