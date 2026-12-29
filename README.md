@@ -19,6 +19,9 @@ embedding.
 
 Click a color in the key to show only that type; click more to add them.
 
+The year menu shows places with a story published that year. Dot sizes, the list
+and popups then count only that year's stories.
+
 One dot is one place, with all its articles. Claude reads the articles and picks
 the type. Where the newsroom filed a story under Commercial Development or
 Residential Development, that label is kept unless the place is academic or

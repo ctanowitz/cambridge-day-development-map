@@ -154,6 +154,17 @@ document.addEventListener('DOMContentLoaded', async () => {
     neighborhoodSelect.appendChild(group);
   }
 
+  const yearSelect = document.getElementById('year-filter');
+  const years = new Set(allPlaces.flatMap(p => p.articles.map(a => (a.date || '').slice(0, 4))).filter(Boolean));
+  for (const y of [...years].sort().reverse()) addOption(yearSelect, y, y);
+
+  // A place's articles from the chosen year, or all of them if none is chosen.
+  // The dot sizes, the list and the popups all go by these.
+  function articlesShown(place) {
+    const year = yearSelect.value;
+    return year ? place.articles.filter(a => (a.date || '').startsWith(year)) : place.articles;
+  }
+
   // The color key is also the type filter. Nothing picked means show everything;
   // picking one or more types shows only those.
   const legend = document.getElementById('legend');
@@ -186,7 +197,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       features: places.map(p => ({
         type: 'Feature',
         geometry: { type: 'Point', coordinates: [p.lng, p.lat] },
-        properties: { id: p.id, type: p.type, count: p.articles.length },
+        properties: { id: p.id, type: p.type, count: articlesShown(p).length },
       })),
     };
   }
@@ -405,6 +416,9 @@ document.addEventListener('DOMContentLoaded', async () => {
     hasExplored = true;
     if (popup) popup.remove();
     const t = TYPES[place.type];
+    const articles = articlesShown(place);
+    const hidden = place.articles.length - articles.length;
+    const count = `${articles.length} article${articles.length > 1 ? 's' : ''}`;
     const el = document.createElement('div');
     el.innerHTML = `
       <div class="popup-name">${escapeHtml(place.name)}</div>
@@ -412,8 +426,10 @@ document.addEventListener('DOMContentLoaded', async () => {
       ${place.address ? `<div class="popup-address">${escapeHtml(place.address)}</div>` : ''}
       ${place.approximate ? '<div class="popup-approximate">Approximate location</div>' : ''}
       ${place.neighborhood ? `<div class="popup-neighborhood">${escapeHtml(place.neighborhood)}</div>` : ''}
-      ${place.articles.length > 1 ? `<div class="popup-article-count">${place.articles.length} articles, newest first</div>` : ''}
-      ${place.articles.map((a) => {
+      ${hidden
+    ? `<div class="popup-article-count">${count} from ${yearSelect.value}, ${hidden} from other years</div>`
+    : articles.length > 1 ? `<div class="popup-article-count">${count}, newest first</div>` : ''}
+      ${articles.map((a) => {
         const others = a.names.filter(n => n !== place.name);
         return `
         <div class="popup-article">
@@ -461,9 +477,10 @@ document.addEventListener('DOMContentLoaded', async () => {
       return;
     }
     for (const place of places) {
-      const newest = place.articles[0];
+      const articles = articlesShown(place);
+      const newest = articles[0];
       const meta = [place.neighborhood, formatDate(newest.date),
-        place.articles.length > 1 ? `${place.articles.length} articles` : ''].filter(Boolean).join(' · ');
+        articles.length > 1 ? `${articles.length} articles` : ''].filter(Boolean).join(' · ');
       const li = document.createElement('li');
       li.tabIndex = 0;
       li.innerHTML = `
@@ -501,11 +518,14 @@ document.addEventListener('DOMContentLoaded', async () => {
   function applyFilters() {
     const q = document.getElementById('search').value.trim().toLowerCase();
     const neighborhood = neighborhoodSelect.value;
-    if (q || neighborhood || pickedTypes.size) hasExplored = true;
+    if (q || neighborhood || yearSelect.value || pickedTypes.size) hasExplored = true;
     // As on the restaurant map, a search ignores the neighborhood. It does keep to
-    // the types picked in the color key, which stays in view.
+    // the chosen year and the types picked in the color key.
     lastFiltered = allPlaces.filter(p => (!pickedTypes.size || pickedTypes.has(p.type))
+      && articlesShown(p).length > 0
       && (q ? p.searchText.includes(q) : !neighborhood || p.neighborhood === neighborhood));
+    const newestDate = p => articlesShown(p)[0].date || '';
+    lastFiltered.sort((x, y) => newestDate(y).localeCompare(newestDate(x)));
     lastHasQuery = !!q;
     if (popup) { popup.remove(); popup = null; }
     const source = map.getSource('developments');
@@ -544,6 +564,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   document.getElementById('search').addEventListener('input', debounce(applyFilters, 150));
   neighborhoodSelect.addEventListener('change', goToNeighborhood);
+  yearSelect.addEventListener('change', applyFilters);
 
   window.addEventListener('resize', () => {
     map.resize();
