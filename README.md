@@ -24,7 +24,8 @@ and popups then count only that year's stories.
 
 One dot is one place, with all its articles. Only articles marked "primary" in
 the sheet's Subject column are used, so a place only mentioned in passing is not
-on the map. Claude reads the articles and picks
+on the map. In a roundup, a site counts only if it gets its own item or at least
+two sentences. Claude reads the articles and picks
 the type. Where the newsroom filed a story under Commercial Development or
 Residential Development, that label is kept unless the place is academic or
 public. Each answer and its reason is in `place_types.json`. To correct one,

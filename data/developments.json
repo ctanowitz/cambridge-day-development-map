@@ -48,54 +48,6 @@
   "type": "commercial"
  },
  {
-  "name": "St. Mary's Convent",
-  "address": "116 Norfolk Street, Cambridge, MA",
-  "excerpt": "Even as Cambridge’s landscape continues to change, some community members are working to honor the city’s past.",
-  "url": "https://www.cambridgeday.com/2026/07/07/preservation-awards-cambridge/",
-  "title": "With preservation awards, Cambridge considers its history",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2025/12/251205i-Meek-reading-room-lights.jpg",
-  "date": "2026-07-07",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.3666518,
-  "lng": -71.0999269,
-  "type": "residential"
- },
- {
-  "name": "Lowell Memorial Park",
-  "address": "204 Brattle St, Cambridge, MA",
-  "excerpt": "Even as Cambridge’s landscape continues to change, some community members are working to honor the city’s past.",
-  "url": "https://www.cambridgeday.com/2026/07/07/preservation-awards-cambridge/",
-  "title": "With preservation awards, Cambridge considers its history",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2025/12/251205i-Meek-reading-room-lights.jpg",
-  "date": "2026-07-07",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.3758832,
-  "lng": -71.1398385,
-  "type": "public"
- },
- {
-  "name": "Wadsworth House at Harvard University",
-  "address": "1341 Massachusetts Ave, Cambridge, MA",
-  "excerpt": "Even as Cambridge’s landscape continues to change, some community members are working to honor the city’s past.",
-  "url": "https://www.cambridgeday.com/2026/07/07/preservation-awards-cambridge/",
-  "title": "With preservation awards, Cambridge considers its history",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2025/12/251205i-Meek-reading-room-lights.jpg",
-  "date": "2026-07-07",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.3733657,
-  "lng": -71.1181059,
-  "type": "academic"
- },
- {
   "name": "Gift of the Wind sculpture at Porter Square",
   "address": "1899 Massachusetts Ave, Cambridge, MA",
   "excerpt": "For years, conversations about restoring “Gift of the Wind,” the red kinetic sculpture at Porter Square, have been hampered by budget deficits and personnel changes at the Massachusetts Bay Transportation Authority.",
@@ -1714,118 +1666,6 @@
   "type": "academic"
  },
  {
-  "name": "Dan's Place",
-  "address": "116 Norfolk St., Cambridge, MA",
-  "excerpt": "Even as Cambridge’s landscape continues to change, some community members are working to honor the city’s past.",
-  "url": "https://www.cambridgeday.com/2026/07/07/preservation-awards-cambridge/",
-  "title": "With preservation awards, Cambridge considers its history",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2025/12/251205i-Meek-reading-room-lights.jpg",
-  "date": "2026-07-07",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3666518,
-  "lng": -71.0999269,
-  "type": "residential"
- },
- {
-  "name": "26 Trowbridge St.",
-  "address": "26 Trowbridge St., Cambridge, MA",
-  "excerpt": "Even as Cambridge’s landscape continues to change, some community members are working to honor the city’s past.",
-  "url": "https://www.cambridgeday.com/2026/07/07/preservation-awards-cambridge/",
-  "title": "With preservation awards, Cambridge considers its history",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2025/12/251205i-Meek-reading-room-lights.jpg",
-  "date": "2026-07-07",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3712633,
-  "lng": -71.1118709,
-  "type": "general"
- },
- {
-  "name": "85 Brattle St.",
-  "address": "85 Brattle St., Cambridge, MA",
-  "excerpt": "Even as Cambridge’s landscape continues to change, some community members are working to honor the city’s past.",
-  "url": "https://www.cambridgeday.com/2026/07/07/preservation-awards-cambridge/",
-  "title": "With preservation awards, Cambridge considers its history",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2025/12/251205i-Meek-reading-room-lights.jpg",
-  "date": "2026-07-07",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3759878,
-  "lng": -71.1240459,
-  "type": "general"
- },
- {
-  "name": "29 Maple St.",
-  "address": "29 Maple St., Cambridge, MA",
-  "excerpt": "Even as Cambridge’s landscape continues to change, some community members are working to honor the city’s past.",
-  "url": "https://www.cambridgeday.com/2026/07/07/preservation-awards-cambridge/",
-  "title": "With preservation awards, Cambridge considers its history",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2025/12/251205i-Meek-reading-room-lights.jpg",
-  "date": "2026-07-07",
-  "categories": [
-   "Development"
-  ],
-  "approximate": true,
-  "lat": 42.3731239,
-  "lng": -71.1045239,
-  "type": "general"
- },
- {
-  "name": "137-139 Cherry St.",
-  "address": "137-139 Cherry St., Cambridge, MA",
-  "excerpt": "Even as Cambridge’s landscape continues to change, some community members are working to honor the city’s past.",
-  "url": "https://www.cambridgeday.com/2026/07/07/preservation-awards-cambridge/",
-  "title": "With preservation awards, Cambridge considers its history",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2025/12/251205i-Meek-reading-room-lights.jpg",
-  "date": "2026-07-07",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.365778,
-  "lng": -71.097076,
-  "type": "general"
- },
- {
-  "name": "23-25 Ellery St.",
-  "address": "23-25 Ellery St., Cambridge, MA",
-  "excerpt": "Even as Cambridge’s landscape continues to change, some community members are working to honor the city’s past.",
-  "url": "https://www.cambridgeday.com/2026/07/07/preservation-awards-cambridge/",
-  "title": "With preservation awards, Cambridge considers its history",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2025/12/251205i-Meek-reading-room-lights.jpg",
-  "date": "2026-07-07",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3708209,
-  "lng": -71.111228,
-  "type": "general"
- },
- {
-  "name": "9 and 11 Mt. Auburn St.",
-  "address": "9-11 Mt. Auburn St., Cambridge, MA",
-  "excerpt": "Even as Cambridge’s landscape continues to change, some community members are working to honor the city’s past.",
-  "url": "https://www.cambridgeday.com/2026/07/07/preservation-awards-cambridge/",
-  "title": "With preservation awards, Cambridge considers its history",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2025/12/251205i-Meek-reading-room-lights.jpg",
-  "date": "2026-07-07",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3705265,
-  "lng": -71.1141296,
-  "type": "general"
- },
- {
   "name": "297 Medford Street affordable housing",
   "address": "297 Medford Street, Somerville, MA",
   "excerpt": "Nine months after the Somerville Community Land Trust (SCLT) and local developer Just A Start (JAS) acquired the land at 297 Medford Street, the team has released the initial images of its design schemes for an 100% affordable housing apartment building.",
@@ -2834,38 +2674,6 @@
   "type": "residential"
  },
  {
-  "name": "299 Broadway",
-  "address": "299 Broadway, Somerville, MA",
-  "excerpt": "Cambridge and Somerville are benefiting from Affordable Housing Development Grant Awards announced Thursday by Gov. Maura Healey at the New England Homes for the Deaf in Danvers.",
-  "url": "https://www.cambridgeday.com/2024/06/20/state-grants-boost-four-affordable-developments-in-neighborhoods-across-cambridge-somerville/",
-  "title": "State grants boost four affordable developments in neighborhoods across Cambridge, Somerville",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2024/06/062124fi-4-Mellen-updated.png",
-  "date": "2024-06-20",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3929925,
-  "lng": -71.0925818,
-  "type": "residential"
- },
- {
-  "name": "Bow Linden",
-  "address": "34 Linden St., Somerville, MA",
-  "excerpt": "Cambridge and Somerville are benefiting from Affordable Housing Development Grant Awards announced Thursday by Gov. Maura Healey at the New England Homes for the Deaf in Danvers.",
-  "url": "https://www.cambridgeday.com/2024/06/20/state-grants-boost-four-affordable-developments-in-neighborhoods-across-cambridge-somerville/",
-  "title": "State grants boost four affordable developments in neighborhoods across Cambridge, Somerville",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2024/06/062124fi-4-Mellen-updated.png",
-  "date": "2024-06-20",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3773188,
-  "lng": -71.0924012,
-  "type": "residential"
- },
- {
   "name": "45 Mystic Ave. incubator lab building",
   "address": "45 Mystic Ave., Somerville, MA",
   "excerpt": "A stretch of Mystic Avenue around Assembly Square is so industrial, polluted and unfriendly to pedestrians that a development will be allowed to eliminate plans for a pocket park and move required civic space off-site, the Somerville Zoning Board of Appeals decided June 5.",
@@ -3056,166 +2864,6 @@
   "lat": 42.3651447,
   "lng": -71.1018016,
   "type": "residential"
- },
- {
-  "name": "Vail Court",
-  "address": "139 Bishop Allen Drive, Cambridge, MA",
-  "excerpt": "In studying the future of city-owned lots and properties in and around Central Square, four have uses already set as affordable housing and open space, while 10 – five buildings and five empty lots – need more discussion.",
-  "url": "https://www.cambridgeday.com/2023/11/14/affordable-housing-public-spaces-are-priorities-for-yearslong-development-of-central-square-lots/",
-  "title": "Affordable housing, public spaces are priorities for yearslong development of Central Square lots",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/11/111423fi-Community-Garden.jpg",
-  "date": "2023-11-14",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3669472,
-  "lng": -71.1038892,
-  "type": "residential"
- },
- {
-  "name": "Cherry Street lot",
-  "address": "35 Cherry St., Cambridge, MA",
-  "excerpt": "In studying the future of city-owned lots and properties in and around Central Square, four have uses already set as affordable housing and open space, while 10 – five buildings and five empty lots – need more discussion.",
-  "url": "https://www.cambridgeday.com/2023/11/14/affordable-housing-public-spaces-are-priorities-for-yearslong-development-of-central-square-lots/",
-  "title": "Affordable housing, public spaces are priorities for yearslong development of Central Square lots",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/11/111423fi-Community-Garden.jpg",
-  "date": "2023-11-14",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3640855,
-  "lng": -71.0979394,
-  "type": "residential"
- },
- {
-  "name": "Brookline Street corner park",
-  "address": "89 Brookline St., Cambridge, MA",
-  "excerpt": "In studying the future of city-owned lots and properties in and around Central Square, four have uses already set as affordable housing and open space, while 10 – five buildings and five empty lots – need more discussion.",
-  "url": "https://www.cambridgeday.com/2023/11/14/affordable-housing-public-spaces-are-priorities-for-yearslong-development-of-central-square-lots/",
-  "title": "Affordable housing, public spaces are priorities for yearslong development of Central Square lots",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/11/111423fi-Community-Garden.jpg",
-  "date": "2023-11-14",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3618486,
-  "lng": -71.1036306,
-  "type": "public"
- },
- {
-  "name": "Emily Street community garden",
-  "address": "3 Emily St., Cambridge, MA",
-  "excerpt": "In studying the future of city-owned lots and properties in and around Central Square, four have uses already set as affordable housing and open space, while 10 – five buildings and five empty lots – need more discussion.",
-  "url": "https://www.cambridgeday.com/2023/11/14/affordable-housing-public-spaces-are-priorities-for-yearslong-development-of-central-square-lots/",
-  "title": "Affordable housing, public spaces are priorities for yearslong development of Central Square lots",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/11/111423fi-Community-Garden.jpg",
-  "date": "2023-11-14",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3599977,
-  "lng": -71.1049732,
-  "type": "public"
- },
- {
-  "name": "3 Bigelow St.",
-  "address": "3 Bigelow St., Cambridge, MA",
-  "excerpt": "In studying the future of city-owned lots and properties in and around Central Square, four have uses already set as affordable housing and open space, while 10 – five buildings and five empty lots – need more discussion.",
-  "url": "https://www.cambridgeday.com/2023/11/14/affordable-housing-public-spaces-are-priorities-for-yearslong-development-of-central-square-lots/",
-  "title": "Affordable housing, public spaces are priorities for yearslong development of Central Square lots",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/11/111423fi-Community-Garden.jpg",
-  "date": "2023-11-14",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3674296,
-  "lng": -71.1061847,
-  "type": "public"
- },
- {
-  "name": "96 Bishop Allen Drive parking lot",
-  "address": "96 Bishop Allen Drive, Cambridge, MA",
-  "excerpt": "In studying the future of city-owned lots and properties in and around Central Square, four have uses already set as affordable housing and open space, while 10 – five buildings and five empty lots – need more discussion.",
-  "url": "https://www.cambridgeday.com/2023/11/14/affordable-housing-public-spaces-are-priorities-for-yearslong-development-of-central-square-lots/",
-  "title": "Affordable housing, public spaces are priorities for yearslong development of Central Square lots",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/11/111423fi-Community-Garden.jpg",
-  "date": "2023-11-14",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3656286,
-  "lng": -71.1023306,
-  "type": "residential"
- },
- {
-  "name": "Green Street/Pleasant Street parking lot",
-  "address": "375 Green St., Cambridge, MA",
-  "excerpt": "In studying the future of city-owned lots and properties in and around Central Square, four have uses already set as affordable housing and open space, while 10 – five buildings and five empty lots – need more discussion.",
-  "url": "https://www.cambridgeday.com/2023/11/14/affordable-housing-public-spaces-are-priorities-for-yearslong-development-of-central-square-lots/",
-  "title": "Affordable housing, public spaces are priorities for yearslong development of Central Square lots",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/11/111423fi-Community-Garden.jpg",
-  "date": "2023-11-14",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3658512,
-  "lng": -71.1057659,
-  "type": "public"
- },
- {
-  "name": "Former health clinic",
-  "address": "205 Western Ave., Cambridge, MA",
-  "excerpt": "In studying the future of city-owned lots and properties in and around Central Square, four have uses already set as affordable housing and open space, while 10 – five buildings and five empty lots – need more discussion.",
-  "url": "https://www.cambridgeday.com/2023/11/14/affordable-housing-public-spaces-are-priorities-for-yearslong-development-of-central-square-lots/",
-  "title": "Affordable housing, public spaces are priorities for yearslong development of Central Square lots",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/11/111423fi-Community-Garden.jpg",
-  "date": "2023-11-14",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3649887,
-  "lng": -71.1104475,
-  "type": "residential"
- },
- {
-  "name": "105 Windsor St.",
-  "address": "105 Windsor St., Cambridge, MA",
-  "excerpt": "In studying the future of city-owned lots and properties in and around Central Square, four have uses already set as affordable housing and open space, while 10 – five buildings and five empty lots – need more discussion.",
-  "url": "https://www.cambridgeday.com/2023/11/14/affordable-housing-public-spaces-are-priorities-for-yearslong-development-of-central-square-lots/",
-  "title": "Affordable housing, public spaces are priorities for yearslong development of Central Square lots",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/11/111423fi-Community-Garden.jpg",
-  "date": "2023-11-14",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3640307,
-  "lng": -71.0968301,
-  "type": "public"
- },
- {
-  "name": "38 Bishop Allen Drive lot",
-  "address": "38 Bishop Allen Drive, Cambridge, MA",
-  "excerpt": "In studying the future of city-owned lots and properties in and around Central Square, four have uses already set as affordable housing and open space, while 10 – five buildings and five empty lots – need more discussion.",
-  "url": "https://www.cambridgeday.com/2023/11/14/affordable-housing-public-spaces-are-priorities-for-yearslong-development-of-central-square-lots/",
-  "title": "Affordable housing, public spaces are priorities for yearslong development of Central Square lots",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/11/111423fi-Community-Garden.jpg",
-  "date": "2023-11-14",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3644479,
-  "lng": -71.100285,
-  "type": "public"
  },
  {
   "name": "Eversource underground substation and cable project",
@@ -3634,70 +3282,6 @@
   "type": "academic"
  },
  {
-  "name": "14 Wendell St.",
-  "address": "14 Wendell St., Cambridge, MA",
-  "excerpt": "Lesley University put a half-dozen Cambridge property listings on the market Thursday worth an estimated $38.2 million.",
-  "url": "https://www.cambridgeday.com/2023/04/28/lesley-university-is-selling-38-2m-in-real-estate-second-round-of-right-sizing-after-a-2021-plan/",
-  "title": "Lesley University is selling $38.2M in real estate, second round of 'right-sizing' after a 2021 plan",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/04/042823fi-Lesley-University-Wendell-Street.jpg",
-  "date": "2023-04-28",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3814507,
-  "lng": -71.1185523,
-  "type": "academic"
- },
- {
-  "name": "16-18 Wendell St.",
-  "address": "16-18 Wendell St., Cambridge, MA",
-  "excerpt": "Lesley University put a half-dozen Cambridge property listings on the market Thursday worth an estimated $38.2 million.",
-  "url": "https://www.cambridgeday.com/2023/04/28/lesley-university-is-selling-38-2m-in-real-estate-second-round-of-right-sizing-after-a-2021-plan/",
-  "title": "Lesley University is selling $38.2M in real estate, second round of 'right-sizing' after a 2021 plan",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/04/042823fi-Lesley-University-Wendell-Street.jpg",
-  "date": "2023-04-28",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.381411,
-  "lng": -71.118305,
-  "type": "residential"
- },
- {
-  "name": "34 Wendell St.",
-  "address": "34 Wendell St., Cambridge, MA",
-  "excerpt": "Lesley University put a half-dozen Cambridge property listings on the market Thursday worth an estimated $38.2 million.",
-  "url": "https://www.cambridgeday.com/2023/04/28/lesley-university-is-selling-38-2m-in-real-estate-second-round-of-right-sizing-after-a-2021-plan/",
-  "title": "Lesley University is selling $38.2M in real estate, second round of 'right-sizing' after a 2021 plan",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/04/042823fi-Lesley-University-Wendell-Street.jpg",
-  "date": "2023-04-28",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3814287,
-  "lng": -71.1168723,
-  "type": "academic"
- },
- {
-  "name": "30 Wendell St. athletics lot",
-  "address": "30 Wendell St., Cambridge, MA",
-  "excerpt": "Lesley University put a half-dozen Cambridge property listings on the market Thursday worth an estimated $38.2 million.",
-  "url": "https://www.cambridgeday.com/2023/04/28/lesley-university-is-selling-38-2m-in-real-estate-second-round-of-right-sizing-after-a-2021-plan/",
-  "title": "Lesley University is selling $38.2M in real estate, second round of 'right-sizing' after a 2021 plan",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/04/042823fi-Lesley-University-Wendell-Street.jpg",
-  "date": "2023-04-28",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3813686,
-  "lng": -71.1171606,
-  "type": "academic"
- },
- {
   "name": "3 Phillips Place",
   "address": "3 Phillips Place, Cambridge, MA",
   "excerpt": "Lesley University put a half-dozen Cambridge property listings on the market Thursday worth an estimated $38.2 million.",
@@ -3711,22 +3295,6 @@
   "approximate": false,
   "lat": 42.3764948,
   "lng": -71.1234757,
-  "type": "academic"
- },
- {
-  "name": "5 Phillips Place",
-  "address": "5 Phillips Place, Cambridge, MA",
-  "excerpt": "Lesley University put a half-dozen Cambridge property listings on the market Thursday worth an estimated $38.2 million.",
-  "url": "https://www.cambridgeday.com/2023/04/28/lesley-university-is-selling-38-2m-in-real-estate-second-round-of-right-sizing-after-a-2021-plan/",
-  "title": "Lesley University is selling $38.2M in real estate, second round of 'right-sizing' after a 2021 plan",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2023/04/042823fi-Lesley-University-Wendell-Street.jpg",
-  "date": "2023-04-28",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3766965,
-  "lng": -71.1236656,
   "type": "academic"
  },
  {
@@ -4643,38 +4211,6 @@
   "type": "commercial"
  },
  {
-  "name": "346 Somerville Ave. project",
-  "address": "346 Somerville Ave., Somerville, MA",
-  "excerpt": "A captain of private equity appears to have bought into Cambridge, returning to the scene of his undergrad and graduate degrees.",
-  "url": "https://www.cambridgeday.com/2021/06/25/a-name-from-harvard-history-returns-to-buy-projects-around-union-square-are-multiplying/",
-  "title": "A name from Harvard history returns to buy; Projects around Union Square are multiplying",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2021/06/062521fi-1130-Massachusetts-Ave.jpg",
-  "date": "2021-06-25",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3805658,
-  "lng": -71.0986383,
-  "type": "residential"
- },
- {
-  "name": "3 Hawkins St. passive-house project",
-  "address": "3 Hawkins St., Somerville, MA",
-  "excerpt": "A captain of private equity appears to have bought into Cambridge, returning to the scene of his undergrad and graduate degrees.",
-  "url": "https://www.cambridgeday.com/2021/06/25/a-name-from-harvard-history-returns-to-buy-projects-around-union-square-are-multiplying/",
-  "title": "A name from Harvard history returns to buy; Projects around Union Square are multiplying",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2021/06/062521fi-1130-Massachusetts-Ave.jpg",
-  "date": "2021-06-25",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3801984,
-  "lng": -71.0981227,
-  "type": "residential"
- },
- {
   "name": "Former Thunder Road redevelopment",
   "address": "379 Somerville Ave., Somerville, MA",
   "excerpt": "A captain of private equity appears to have bought into Cambridge, returning to the scene of his undergrad and graduate degrees.",
@@ -4801,22 +4337,6 @@
   "lat": 42.373176,
   "lng": -71.0947096,
   "type": "residential"
- },
- {
-  "name": "619 Cambridge St. commercial building",
-  "address": "619 Cambridge St., Cambridge, MA",
-  "excerpt": "A construction permit for a $155.2 million, 12-story life-science building at 441 Morgan Ave., North Point, was issued May 18 as part of a larger DivcoWest project known as “ Parcel U.” It was reported May 28 by the Bldup platform.",
-  "url": "https://www.cambridgeday.com/2021/06/11/north-point-to-get-12-story-life-science-building-mit-buys-gas-station-advances-its-kendall-tower/",
-  "title": "North Point to get 12-story life-science building, MIT buys gas station, advances its Kendall tower",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2021/06/061121fi-441-Morgan.png",
-  "date": "2021-06-11",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3721214,
-  "lng": -71.0866617,
-  "type": "commercial"
  },
  {
   "name": "Cambria hotel",
@@ -4963,22 +4483,6 @@
   "type": "academic"
  },
  {
-  "name": "Broadway Investment Realty mixed-use building",
-  "address": "152-158 Broadway, Somerville, MA",
-  "excerpt": "The hyper complicated Alexandria Real Estate Equities zoning petition that passed in March 2020 brought together recreational land the city has wanted for three decades and made room for an entire Eversource electrical substation by looping in the developer Boston Properties.",
-  "url": "https://www.cambridgeday.com/2021/04/23/met-pipe-suing-alexandria-over-its-binney-math-mit-preps-update-for-93-year-old-dorm-building/",
-  "title": "Met Pipe suing Alexandria over its Binney math; MIT preps update for 93-year-old dorm building",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2021/04/042221fi-MIT-Student-Life-Burton-Conner-dorm.jpg",
-  "date": "2021-04-23",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3881882,
-  "lng": -71.0854027,
-  "type": "residential"
- },
- {
   "name": "Walden Square Apartments",
   "address": "21 Walden Square Road, Cambridge, MA",
   "excerpt": "The owner of Walden Square Apartments, an affordable housing community in North Cambridge with 240 apartments over 21 buildings, plans to add a seven-story apartment building off Raymond Street with 103 more units.",
@@ -5089,22 +4593,6 @@
   "lat": 42.361631,
   "lng": -71.0924165,
   "type": "academic"
- },
- {
-  "name": "401 Park (former Landmark Center)",
-  "address": "401 Park, Boston, MA",
-  "excerpt": "Plans were released this week for the building that will house a College of Computing at the Massachusetts Institute of Technology – an eight-story, 120-foot structure of 174,000 square feet coming to 51 Vassar St., Area II, replacing the institute’s distinctive Cyclotron Building.",
-  "url": "https://www.cambridgeday.com/2021/01/10/mits-college-of-computing-building-takes-shape-as-alexandria-and-biomed-make-moves-in-boston/",
-  "title": "MIT's College of Computing building takes shape as Alexandria and BioMed make moves in Boston",
-  "image": "https://www.cambridgeday.com/wp-content/uploads/2021/01/011021i-College-of-Computing-front.png",
-  "date": "2021-01-10",
-  "categories": [
-   "Development"
-  ],
-  "approximate": false,
-  "lat": 42.3441485,
-  "lng": -71.1023674,
-  "type": "commercial"
  },
  {
   "name": "601 Congress",
