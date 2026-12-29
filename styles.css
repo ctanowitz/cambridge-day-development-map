@@ -1,0 +1,529 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Barlow', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1a1a1a;
+}
+
+/* Fixed height, not 100vh: this page is meant to be embedded in an iframe via
+   Pym.js, which sizes the iframe to match THIS page's natural content height.
+   Using a viewport unit here would make the content height depend on the
+   iframe's current height instead -- a circular relationship that leaves the
+   embed stuck at whatever height the iframe happened to start at. */
+.app {
+  display: flex;
+  height: 640px;
+  position: relative;
+}
+
+.sidebar {
+  width: 340px;
+  min-width: 260px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #ddd;
+  background: #fafafa;
+  overflow: hidden;
+  transition: width 0.25s ease, min-width 0.25s ease, border-color 0.25s ease;
+}
+
+.app.sidebar-collapsed .sidebar {
+  width: 0;
+  min-width: 0;
+  border-right-color: transparent;
+}
+
+/* The arrow tab that shows/hides the sidebar -- sits right at its edge and
+   slides over with it, so it's always reachable whether the list is open or
+   collapsed. */
+.sidebar-toggle {
+  position: absolute;
+  top: 50%;
+  left: 340px;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0;
+  border: 1px solid #ccc;
+  border-left: none;
+  border-radius: 0 6px 6px 0;
+  background: #fff;
+  color: #555;
+  cursor: pointer;
+  z-index: 5;
+  white-space: nowrap;
+  transition: left 0.25s ease, width 0.25s ease, padding 0.25s ease;
+}
+
+.sidebar-toggle:hover {
+  background: #f3f3f3;
+}
+
+/* Collapsed state is wider, to fit the "Search" label next to the arrow --
+   there's no visible search box at this point, so the tab spells it out. */
+.app.sidebar-collapsed .sidebar-toggle {
+  left: 0;
+  width: auto;
+  padding: 0 10px 0 8px;
+}
+
+.sidebar-toggle-arrow {
+  display: inline-block;
+  font-size: 15px;
+  line-height: 1;
+  transition: transform 0.25s ease;
+}
+
+.app.sidebar-collapsed .sidebar-toggle-arrow {
+  transform: rotate(180deg);
+}
+
+.sidebar-toggle-label {
+  display: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.app.sidebar-collapsed .sidebar-toggle-label {
+  display: inline;
+}
+
+.filters {
+  padding: 16px 16px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.filters input,
+.filters select {
+  font-family: inherit;
+  font-size: 13px;
+  padding: 7px 9px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.story-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  flex: 1;
+  border-top: 1px solid #e5e5e5;
+}
+
+.story-list li {
+  padding: 10px 16px;
+  border-bottom: 1px solid #e5e5e5;
+  cursor: pointer;
+}
+
+.story-list li:hover,
+.story-list li.active {
+  background: #eef3ff;
+}
+
+.story-row {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.story-thumb {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 5px;
+  flex-shrink: 0;
+}
+
+.story-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.story-name {
+  font-weight: 600;
+  font-size: 13.5px;
+  margin: 0 0 2px;
+}
+
+.story-meta {
+  font-size: 11.5px;
+  color: #777;
+  margin: 0 0 3px;
+}
+
+.story-headline {
+  font-size: 12px;
+  font-weight: 600;
+  color: #222;
+  margin: 0 0 2px;
+  line-height: 1.3;
+}
+
+.story-excerpt {
+  font-size: 12px;
+  color: #444;
+  margin: 0;
+  line-height: 1.35;
+}
+
+.map-container {
+  flex: 1;
+  position: relative;
+}
+
+#map {
+  position: absolute;
+  inset: 0;
+}
+
+.maplibregl-popup {
+  max-width: 260px;
+}
+
+.popup-group-count {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.maplibregl-popup-content {
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.popup-group-entry {
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.popup-group-entry:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.popup-article-count {
+  font-size: 10.5px;
+  color: #888;
+  margin-bottom: 6px;
+}
+
+.popup-article {
+  padding-top: 6px;
+  margin-top: 6px;
+  border-top: 1px dashed #e5e5e5;
+}
+
+.popup-article:first-child {
+  padding-top: 0;
+  margin-top: 0;
+  border-top: none;
+}
+
+.popup-article-image {
+  display: block;
+  width: 100%;
+  max-height: 130px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+.popup-article-title {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #1a56db;
+  text-decoration: none;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+
+.popup-article-title:hover {
+  text-decoration: underline;
+}
+
+.popup-article-date {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #888;
+  margin-bottom: 2px;
+}
+
+.popup-name {
+  font-weight: 600;
+  font-size: 14px;
+  margin: 0 0 4px;
+}
+
+.popup-cuisine {
+  display: inline-block;
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #9a6b00;
+  background: #fff3d6;
+  border-radius: 3px;
+  padding: 1px 6px;
+  margin-bottom: 6px;
+}
+
+.popup-address {
+  font-size: 12px;
+  color: #555;
+  margin: 0 0 6px;
+}
+
+.popup-neighborhood {
+  font-size: 11px;
+  color: #888;
+  margin: 0 0 6px;
+ }
+
+.popup-excerpt {
+  font-size: 12.5px;
+  line-height: 1.4;
+  margin: 0 0 8px;
+}
+
+.popup-link {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #1a56db;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .app {
+    flex-direction: column;
+    height: 900px;
+  }
+  .sidebar {
+    width: 100%;
+    height: 360px;
+    transition: height 0.25s ease;
+  }
+  .app.sidebar-collapsed .sidebar {
+    width: 100%;
+    height: 0;
+    min-width: 0;
+  }
+  .map-container {
+    height: 540px;
+    transition: height 0.25s ease;
+  }
+  .app.sidebar-collapsed .map-container {
+    height: 900px;
+  }
+  /* A horizontal pill rather than the desktop's vertical tab, so the
+     "Search" label (when collapsed) reads normally -- only the arrow glyph
+     itself rotates, to point up/down instead of left/right. */
+  .sidebar-toggle {
+    left: 50%;
+    top: 360px;
+    transform: translate(-50%, -50%);
+    width: auto;
+    height: 24px;
+    padding: 0 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  .sidebar-toggle-arrow {
+    transform: rotate(90deg);
+  }
+  /* Same selector specificity as the desktop ".app.sidebar-collapsed
+     .sidebar-toggle" rule above, so `left` must be repeated here too --
+     otherwise that earlier, equally-specific rule's `left: 0` would win
+     over this media query's own `left: 50%`. */
+  .app.sidebar-collapsed .sidebar-toggle {
+    left: 50%;
+    top: 0;
+    width: auto;
+    padding: 0 10px;
+  }
+  .app.sidebar-collapsed .sidebar-toggle-arrow {
+    transform: rotate(-90deg);
+  }
+}
+
+/* ---- Additions for the development map ---- */
+
+.type-tag {
+  display: inline-block;
+  font-size: 10.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #fff;
+  border-radius: 3px;
+  padding: 1px 6px;
+  margin-bottom: 6px;
+}
+
+.type-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 6px;
+  flex-shrink: 0;
+}
+
+.story-name .type-dot {
+  width: 9px;
+  height: 9px;
+  margin-right: 5px;
+}
+
+.popup-article-project {
+  font-size: 11.5px;
+  color: #555;
+  margin-bottom: 2px;
+}
+
+.popup-approximate {
+  font-size: 11px;
+  font-style: italic;
+  color: #777;
+  margin: 0 0 6px;
+}
+
+.legend {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 5px;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+  padding: 5px 6px;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.legend button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 3px 5px;
+  border: 0;
+  border-radius: 3px;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.legend button:hover {
+  background: #eef0f3;
+}
+
+.legend button[hidden] {
+  display: none;
+}
+
+.legend.filtering .legend-item[aria-pressed="false"] {
+  opacity: 0.45;
+}
+
+.legend .legend-item[aria-pressed="true"] {
+  font-weight: 600;
+}
+
+.legend .legend-reset {
+  margin-top: 3px;
+  font-weight: 600;
+  color: #1a56db;
+}
+
+.maplibregl-ctrl button.view-toggle {
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* A fixed height, so the popup knows its full size before the photo loads and
+   can open on the side with room for it. */
+.popup-article-image {
+  height: 130px;
+  background: #eee;
+}
+
+/* On phones, keep the whole Search tab inside the page (it was half cut off). */
+@media (max-width: 700px) {
+  .app.sidebar-collapsed .sidebar-toggle {
+    top: 8px;
+    transform: translate(-50%, 0);
+    height: 30px;
+  }
+}
+
+/* "You are here" is near-black, so it isn't mistaken for a blue residential dot. */
+.you-are-here {
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
+}
+
+.you-dot {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: #111;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 2px #111, 0 1px 6px rgba(0, 0, 0, 0.5);
+}
+
+.you-label {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #111;
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  border-radius: 3px;
+  padding: 2px 7px;
+}
+
+.map-notice {
+  position: absolute;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  width: max-content;
+  max-width: 62%;
+  background: #111;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1.35;
+  border-radius: 5px;
+  padding: 8px 12px;
+}
+
+.map-notice:empty {
+  display: none;
+}

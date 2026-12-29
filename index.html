@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Cambridge Day Development Map</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body>
+  <div class="app sidebar-collapsed" id="app">
+    <aside class="sidebar" id="sidebar" inert>
+      <div class="filters">
+        <input id="search" type="text" placeholder="Search developments&hellip;" aria-label="Search developments" autocomplete="off" />
+        <select id="neighborhood-filter" aria-label="Neighborhood">
+          <option value="">All neighborhoods</option>
+        </select>
+      </div>
+      <ul class="story-list" id="story-list"></ul>
+    </aside>
+    <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Show development list" title="Show development list">
+      <span class="sidebar-toggle-arrow">&rsaquo;</span>
+      <span class="sidebar-toggle-label">Search</span>
+    </button>
+    <main class="map-container">
+      <div id="map"></div>
+      <div class="map-notice" id="map-notice" role="status"></div>
+      <div class="legend" id="legend" role="group" aria-label="Filter by type"></div>
+    </main>
+  </div>
+
+  <script src="https://pym.nprapps.org/pym.v1.min.js"></script>
+  <script src="map.js?v=11"></script>
+</body>
+</html>

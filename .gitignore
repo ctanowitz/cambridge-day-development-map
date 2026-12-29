@@ -1,0 +1,7 @@
+.env
+.DS_Store
+__pycache__/
+*.pyc
+.claude/
+# Working notes behind the dot colors; the page does not use them.
+place_types.json
