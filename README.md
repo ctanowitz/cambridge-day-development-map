@@ -2,6 +2,8 @@
 
 **Live:** https://ctanowitz.github.io/cambridge-day-development-map/
 
+**How it was built and what the data means:** [release notes](RELEASE_NOTES.md)
+
 A 3D map of the development stories in the "Cambridge Day Developments" Google
 Sheet. Same setup as the restaurant map: a plain static page using MapLibre GL
 and free OpenStreetMap tiles from OpenFreeMap (no API key), with Pym.js for
