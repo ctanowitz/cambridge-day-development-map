@@ -335,7 +335,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   const isMobile = window.matchMedia('(pointer: coarse)').matches || /Android|iPhone|iPad/.test(navigator.userAgent);
   if (isMobile) map.addControl(new LocateButton(), 'top-right');
 
-  map.on('load', () => {
+  // "style.load", not "load": that one waits for every map tile, which for the
+  // tilted 3D view can take many seconds. This way the dots show right away and
+  // the buildings fill in behind them.
+  map.once('style.load', () => {
     // Give the base map's buildings some depth: taller ones are darker.
     if (map.getLayer('building-3d')) {
       map.setPaintProperty('building-3d', 'fill-extrusion-color', [
