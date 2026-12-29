@@ -11,7 +11,8 @@ spreadsheet was decided.
 **The short version:** the facts come from Cambridge Day's own articles. An AI
 model (Claude) read them to pick out addresses, subjects, types and dollar values,
 and scripts checked its answers where they could. Samples and borderline cases were
-reviewed, but no editor has checked every row. Please treat the map as a guide to
+reviewed, but no editor has checked every row. The exact instructions Claude was
+given are under [Prompts](#prompts). Please treat the map as a guide to
 the coverage, not as an official record of development.
 
 ## By the numbers
@@ -185,3 +186,218 @@ These checks measure consistency. They don't replace an editor's review.
 
 Either way, the map changes after the next update. Subject and value corrections
 typed into the spreadsheet are not overwritten.
+
+## Prompts
+
+These are the instructions the scripts gave Claude for every decision it made. The model was
+Claude Sonnet 5.6 (`claude-sonnet-5-6`). Words in curly braces, such as `{title}` and `{text}`,
+were replaced with the article's own headline, text or addresses. The wording is copied from the
+scripts; only the line breaks were changed to fit the page.
+
+### 1. Which sites is the article about?
+
+Asked once for each of the 348 articles. A script then dropped any address whose number and
+street did not appear in the article.
+
+```text
+This is a news article from Cambridge Day, which covers Cambridge and Somerville, Massachusetts.
+
+Headline: {title}
+
+"""
+{text}
+"""
+
+List the real-estate development(s), building(s) or site(s) this article is centrally about.
+Return ONLY a JSON array, no prose. Each element:
+- "name": short name of the development or site
+- "address": its street address as given in the headline or text, with street number (ranges are
+  fine, e.g. "32-44 White St.", as are spelled-out numbers, e.g. "One Canal Park"). null if the
+  article gives no numbered street address for it.
+- "city": the city or town it is in, judged from the article; null if you cannot tell
+
+Rules:
+- Only main subjects. Leave out places mentioned in passing, as comparison or background,
+  meeting venues, and offices of developers or agencies.
+- A roundup that really covers several projects gets one element for each.
+- One site with several addresses gets one element with its principal address.
+- Never supply an address from your own knowledge.
+- For articles about policy, zoning in general, or people, with no particular site, return [].
+```
+
+### 2. What is the site called?
+
+Asked for articles that gave no address for a site, or named no site.
+
+```text
+This Cambridge Day article (Cambridge/Somerville, Massachusetts) gives no street address for the
+item(s) below.
+
+Headline: {title}
+
+"""
+{text}
+"""
+
+Items: {items}
+
+For each item, find what in the article identifies its physical location, so it can be looked up
+in a directory. Return ONLY a JSON array with one element per item, in order:
+- "place": the proper name of the specific building, complex, park or site, as people would look
+  it up (e.g. "Jefferson Park Federal"); null if there isn't one
+- "aliases": up to 4 other searchable names or clues from the article for the same site: former
+  or alternate names, a business occupying it, developer plus project name, a street
+  intersection, a street address of the site
+- "city": the city it is in, or null
+
+Rules:
+- It must be a specific site. A whole neighborhood, district, square, corridor or street is too
+  broad: null.
+- For "(whole article)", give a place only if the article is substantially about that one site.
+  Policy, zoning or people stories are null, even if they mention buildings as examples.
+- Never use a meeting venue, or the office of a developer or agency.
+```
+
+### 3. Which directory entry is that site?
+
+Asked for each named place. The entries offered came from Cambridge's public development
+records, Google Places and sites already located from other articles. Claude could only pick from
+the list or answer "none"; it could not supply an address.
+
+```text
+Which directory entry, if any, is the site a news article is about?
+
+Article headline: {title}
+Article opening: {text}
+
+Site: {place}
+Also known as / clues: {aliases}
+City: {city}
+
+Directory entries:
+{listing}
+
+Return ONLY JSON: {"choice": <entry number or null>}
+
+Choose an entry only if it is the same site, or a building or address clearly within it. For a
+phase or building of a larger complex, prefer the entry for that phase, else the complex as a
+whole. If the site is the article's project, prefer an entry for that project over a business
+that shares its name. A nearby place, a developer's office, a similar name, or a different
+project by the same developer is not a match: use null.
+```
+
+### 4. Which names are the same site?
+
+Asked once, for all the named places together, so that a site found under one name also
+located its other names.
+
+```text
+These are sites named in Cambridge Day development articles (Cambridge/Somerville,
+Massachusetts). Different articles often name the same site or project differently.
+
+{listing}
+
+Group the entries that are the same project on the same site. Do not group projects that merely
+share a developer, neighborhood or square, and do not group a project with a separate building
+near it. Return ONLY a JSON array of arrays of entry numbers, listing only groups of two or
+more.
+```
+
+### 5. Is the address primary, and what is its value?
+
+Asked for each of the 247 articles with an address. A script then checked that the quoted
+words were in the article and that the number matched them.
+
+This is the current wording. The first pass used a looser rule for roundups and asked for values
+only for primary sites. After each change, only the articles it could affect were read again:
+those with more than one primary address, then those with a secondary address.
+
+```text
+This is a news article from Cambridge Day, which covers Cambridge and Somerville, Massachusetts.
+
+Headline: {title}
+
+"""
+{text}
+"""
+
+A spreadsheet lists these addresses for the article:
+
+{items}
+
+First decide what the article is primarily about. Then, for each address, judge:
+
+"subject":
+- "primary": this site is the article's main subject or one of its main subjects. In a roundup,
+  or any article that covers several sites, a site is primary only if the article gives it a
+  section or news item of its own, or really discusses it: at least two sentences that are
+  specifically about that site. Judge each site by itself; the others in the same article may
+  differ. Photo captions don't count.
+- "secondary": the site is not what the article is mainly about, or is one of several that the
+  article only lists or gives a single sentence or part of one. For example it is background, a
+  comparison, an example in a story about policy or a wider trend, a neighbor, a meeting place
+  or an office; or the address belongs to a different place than the article's subject.
+Some addresses were looked up from the site's name and are not in the article. Don't mark one
+secondary just because the address isn't in the text; do so only if the site isn't a main
+subject, or the article shows the address is a different place.
+
+"value": for every site, primary or secondary, the dollar value the article gives directly for
+that site, as a plain number in dollars ("$1.2 million" is 1200000). If there are several, take
+the first of these that the article gives:
+1. project cost: the total cost of the development, construction or renovation
+2. sale price: what the property sold for, or is being bought for
+3. assessed or appraised value
+4. asking price
+5. funding: a loan, grant or public money for this site's project
+6. other: another sum that measures what this site or project is worth
+Use the most recent figure if it changed, and the middle of a range. Use null if there is none.
+Never use rents, prices of single units, prices per square foot, fees, fines, taxes, donations
+to the community, a developer's payments to the city, or a figure that covers other sites as
+well. Never use your own knowledge.
+
+Return ONLY a JSON object:
+{"main_subject": "short phrase", "roundup": true or false, "rows": [{"n": 1, "subject": "...",
+"reason": "one short sentence", "value": number or null, "kind": "project cost|sale
+price|assessed or appraised value|asking price|funding|other" or null, "quote": "the exact words
+from the article that give the figure" or null}]}
+with one entry in "rows" for each address, in order.
+```
+
+### 6. What type of place is it?
+
+Asked for each place, with all its primary articles. The newsroom's own category can override
+the answer, as described under [How places were categorized](#how-places-were-categorized).
+
+```text
+These are news articles from Cambridge Day, all about one place in the Cambridge, Massachusetts
+area.
+
+Place: {name}
+Address: {address}
+
+{articles}
+
+What is being built, planned, renovated or fought over at THIS place? Some articles also cover
+other places; ignore those. If plans changed over time, go by the most recent plan. Go down this
+list and choose the first that fits:
+1. "residential": public, subsidized or affordable housing, whoever owns the land or used to own
+  it (including former university property that is becoming affordable housing, and city lots
+  planned for housing).
+2. "academic": related to a university or college (MIT, Harvard, Lesley, Tufts and so on): it is
+  owned, being developed, being sold or mainly used by the school. Includes dorms, classrooms,
+  campus buildings, and housing, labs, shops or mixed projects the school itself is developing.
+  Not academic: a private company's project that merely has a university tenant, partner or
+  neighbor, or property the school has already sold to someone with other plans.
+3. "public": parks, plazas, gardens, streets, paths, transit, public schools, libraries,
+  courthouses, government buildings, city-owned community centers, public art, public parking,
+  and other publicly owned facilities and land.
+4. "residential": homes are the main use (apartments, condos, senior housing, shelters), even
+  with some shops or community space on the ground floor.
+5. "commercial": business is the main use (offices, labs, retail, restaurants, hotels, theaters
+  and other entertainment run as businesses, private utility companies' facilities).
+6. "general": homes and commercial space are both major parts; or it is something else
+  (religious or nonprofit buildings); or the articles don't say what the use is.
+
+Return ONLY a JSON object: {"type": "...", "reason": "one short sentence with the facts from the
+articles"}
+```
