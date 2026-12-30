@@ -72,10 +72,12 @@ version of the restaurant map's snippet:
 ## Updating
 
 After adding articles with `../Development/cambridgeday_developments.py`, fill in
-their Subject and Value (this uses Anthropic API credit, about a cent an article):
+their Subject and Value, then give each site in a roundup its own subhead, first
+sentence and image (this uses Anthropic API credit, about a cent an article for each step):
 
 ```bash
 "../Cambridge Day Restaurants/venv/bin/python3" ../Development/review_articles.py
+"../Cambridge Day Restaurants/venv/bin/python3" ../Development/split_roundups.py
 ```
 
 Then, or after editing the sheet by hand:

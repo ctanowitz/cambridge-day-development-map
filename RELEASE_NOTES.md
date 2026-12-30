@@ -1,9 +1,9 @@
 # Release notes: Cambridge Day Development Map
 
-**Version 1.0, December 29, 2026**
+**Version 1.1, December 29, 2026**
 Map: https://ctanowitz.github.io/cambridge-day-development-map/
 
-This version maps 167 places covered in 237 Cambridge Day development articles
+This version maps 168 places covered in 237 Cambridge Day development articles
 published from 2020 through 2026. These notes explain where the information came
 from, how each place got its color, and how each row in the underlying
 spreadsheet was decided.
@@ -15,6 +15,10 @@ reviewed, but no editor has checked every row. The exact instructions Claude was
 given are under [Prompts](#prompts). Please treat the map as a guide to
 the coverage, not as an official record of development.
 
+**New in 1.1:** in roundup articles, each place now has its own first sentence, its own
+subhead where the article gives it one, and only a photo that shows it. See
+[Roundup articles](#roundup-articles).
+
 ## By the numbers
 
 | | |
@@ -22,10 +26,10 @@ the coverage, not as an official record of development.
 | Articles read | 348 (January 5, 2020 to December 23, 2026) |
 | Rows in the spreadsheet | 464 (one for each site in each article) |
 | Rows with an address | 356 |
-| Primary / secondary | 305 / 51 |
+| Primary / secondary | 306 / 50 |
 | Rows with a dollar value | 136 |
-| Rows on the map | 305, from 237 articles |
-| Places on the map | 167: 122 in Cambridge, 43 in Somerville, 2 in Boston |
+| Rows on the map | 306, from 237 articles |
+| Places on the map | 168: 122 in Cambridge, 44 in Somerville, 2 in Boston |
 
 ## How it was built
 
@@ -62,7 +66,7 @@ someone runs the update steps in the [README](README.md).
 | Color | Type | Places | What it covers |
 |---|---|---|---|
 | Blue | Residential | 80 | Homes are the main use, including public and affordable housing |
-| Red | Commercial | 56 | Offices, labs, shops, restaurants, hotels, private utilities |
+| Red | Commercial | 57 | Offices, labs, shops, restaurants, hotels, private utilities |
 | Yellow | Academic | 14 | Owned, developed or mainly used by a university or college |
 | Purple | General development | 9 | A major mix of homes and business, something else, or not stated |
 | Green | Public | 8 | Parks, streets, transit, public schools, city buildings |
@@ -80,7 +84,7 @@ Claude read each place's articles and used the first rule that fit:
 
 **The newsroom's own category comes first in one case.** If a place's stories were
 filed under Commercial or Residential Development (but not both), that label is
-used, unless the place is academic or public. This decided 14 of the 167 places. Most
+used, unless the place is academic or public. This decided 14 of the 168 places. Most
 stories are filed only under Development, so the articles decided the rest.
 
 If plans changed over time, the most recent plan counts. A place has one color, even
@@ -96,7 +100,7 @@ and a site covered in five articles has five.
 - An address given in the article is used as written. A script confirmed that its
   number and street really appear in the text. This covers 254 rows.
 - If the article names a site but gives no address ("Jefferson Park"), the name was
-  matched to one. Those 102 rows are marked **needs checking**. Their addresses came
+  matched to one. Those 102 rows were marked **needs checking**; one has been confirmed since. Their addresses came
   from other Cambridge Day articles (38), Cambridge's public development records (36)
   and Google Places (28).
 - If neither worked, the row says **no address**. Of these 108 rows, 92 are about
@@ -147,6 +151,23 @@ primary or secondary. If there were several, the first available of these was us
 
 Headline, link, date, category and header image come straight from WordPress. The first
 sentence is taken from the article text. Development is a short name for the site.
+Roundups are the exception.
+
+### Roundup articles
+
+A roundup covers several sites, each in its own passage. For the 117 rows from the 25
+roundups, the article's lead headline, sentence and photo were replaced this way:
+
+- **Headline:** the subhead over that site's item. Only 18 rows have one. Most roundup items
+  are bullets under a general label such as "In other development news", so the other 99 rows
+  keep the article's headline. No headlines were written for them.
+- **First sentence:** the first sentence of the paragraph or bullet about that site. Sites
+  that share a paragraph share a sentence.
+- **Image:** kept if it shows that site, otherwise swapped for one in the article that does,
+  otherwise left blank. 37 rows have an image and 80 are blank.
+
+Claude chose which passage, subhead and image belong to each site. A script copied the words
+from the article.
 
 ## How it was checked
 
@@ -156,6 +177,9 @@ sentence is taken from the article text. Development is a short name for the sit
   325 Binney St., which stayed primary.
 - **Values:** each figure was checked against the article's words. Four were corrected
   by hand, including one that was an average the article never stated.
+- **Roundups:** the possible roundups were read more than once, and disagreements were settled
+  by looking at the articles. Every new headline and sentence was matched to the article's
+  text, and all 36 photos in use were looked at.
 - **Types:** in a blind test, Claude matched the newsroom's label on all 14 places
   tested.
 
@@ -167,9 +191,7 @@ These checks measure consistency. They don't replace an editor's review.
   about, or filed under other categories, aren't here.
 - **Project status isn't tracked.** Proposed, stalled, finished and abandoned projects
   look the same.
-- **102 rows still need their address checked.** One known problem is Boynton Gateway,
-  whose looked-up address doesn't match the article. It is marked secondary, so it is
-  off the map until corrected.
+- **101 rows still need their address checked.**
 - **Large sites have one dot**, though they may cover several blocks. A site can also
   have two dots if articles give it different addresses.
 - **Some calls are debatable.** Examples: Eversource substations are commercial
@@ -400,4 +422,48 @@ list and choose the first that fits:
 
 Return ONLY a JSON object: {"type": "...", "reason": "one short sentence with the facts from the
 articles"}
+```
+
+### 7. Which part of a roundup belongs to each site?
+
+Asked for each article with more than one site in the spreadsheet, or with a headline that joins
+several stories. The article was split into numbered pieces, and Claude answered with numbers, so
+the words come from the article. The script ignored a subhead unless it was the one directly over
+the chosen text. One article was treated as a roundup by hand, because the readings disagreed: the
+2023 story on Central Square's city-owned lots.
+
+```text
+This is an article from Cambridge Day, which covers Cambridge and Somerville, Massachusetts. It
+is split into numbered pieces.
+
+Headline: {title}
+
+{pieces}
+
+A spreadsheet has one row for each of these sites:
+
+{sites}
+
+First decide whether the article is a roundup: it covers two or more sites (or a site and other
+separate news), and different passages, sections or list items are about different ones. It is
+not a roundup if it is one continuous story or trend piece that only refers to the sites as it
+goes along.
+
+Then, for each site, give:
+- "text": the number of the TEXT piece where the article begins its item about that site: the
+  first paragraph or list item that is mainly about it. If no piece is mainly about it, the
+  piece that says the most about it. Not a passing mention in an introduction that lists several
+  sites, if the site has its own piece later.
+- "subhead": the number of the SUBHEAD piece that heads that site's own item, only if the
+  subhead is specifically about that site or its item. null if there is none, or if the subhead
+  covers several sites or is a general label such as "In other development news".
+- "image": the number of an IMAGE piece that shows that site (the place itself, a rendering or
+  plan of it, or people or an event at it), judging by the caption and file name. If the
+  featured image shows it, give the featured image. null if no image shows that site. Never
+  guess: an image of a different site, or one you can't tell is this site, is null.
+
+Return ONLY a JSON object:
+{"roundup": true or false, "why": "one short sentence", "sites": [{"n": 1, "text": number,
+"subhead": number or null, "image": number or null}]}
+with one entry for each site, in order.
 ```
