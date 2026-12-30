@@ -1,6 +1,6 @@
 # Release notes: Cambridge Day Development Map
 
-**Version 1.1, December 29, 2026**
+**Version 1.2, December 29, 2026**
 Map: https://ctanowitz.github.io/cambridge-day-development-map/
 
 This version maps 168 places covered in 237 Cambridge Day development articles
@@ -15,8 +15,9 @@ reviewed, but no editor has checked every row. The exact instructions Claude was
 given are under [Prompts](#prompts). Please treat the map as a guide to
 the coverage, not as an official record of development.
 
-**New in 1.1:** in roundup articles, each place now has its own first sentence, its own
-subhead where the article gives it one, and only a photo that shows it. See
+**New in 1.2:** a place in a roundup article with no subhead of its own now shows the place
+name instead of the article's headline. **New in 1.1:** places in roundups got their own
+subhead, first sentence and photo where the article has them. See
 [Roundup articles](#roundup-articles).
 
 ## By the numbers
@@ -160,7 +161,8 @@ roundups, the article's lead headline, sentence and photo were replaced this way
 
 - **Headline:** the subhead over that site's item. Only 18 rows have one. Most roundup items
   are bullets under a general label such as "In other development news", so the other 99 rows
-  keep the article's headline. No headlines were written for them.
+  use the place name from the Development column. Those names are labels Claude gave the
+  sites, not headlines Cambridge Day wrote.
 - **First sentence:** the first sentence of the paragraph or bullet about that site. Sites
   that share a paragraph share a sentence.
 - **Image:** kept if it shows that site, otherwise swapped for one in the article that does,
